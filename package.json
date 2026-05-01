@@ -1,0 +1,15 @@
+{
+  "name": "index-html",
+  "version": "1.0.0",
+  "description": "SafetyHub Global - Premium Safety, Electrical & Instrumentation Delivered",
+  "main": "index.html.html",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": ["safety", "electrical", "instrumentation"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
